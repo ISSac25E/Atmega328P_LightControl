@@ -27,4 +27,5 @@ It provided with very basic commands like fade on/off and change splash light co
 All configuration was stored on EEPROM memory and with configuration can be changed using UDP commands.
 
 ## UDP API Map:
-<img width="2642" height="1354" alt="image" src="https://github.com/user-attachments/assets/a210df73-dfd4-4fbc-a96c-5f625d7c5549" />
+<img width="2649" height="1356" alt="image" src="https://github.com/user-attachments/assets/0793c4f7-24c4-4628-aeb6-8f232f8329d0" />
+
